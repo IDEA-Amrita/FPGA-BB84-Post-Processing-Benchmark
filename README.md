@@ -1,2 +1,2 @@
 # FPGA-BB84-Post-Processing-Benchmark
-FPGA hardware research benchmark / classical BB84 post-processing emulator
+The project pairs a mathematically documented Python software reference model—simulating Alice/Bob raw bits, basis choices, channel noise, and demonstration intercept-and-resend Eve behavior—with a synthesizable Verilog/SystemVerilog FPGA core for key sifting and QBER sample/error counting. It benchmarks throughput, core vs. end-to-end latency, clock frequency, and LUT/BRAM resource usage on the club's physical FPGA board while enforcing bit-for-bit correctness against the software oracle.
